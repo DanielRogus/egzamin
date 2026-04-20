@@ -1,0 +1,13 @@
+body{
+    background-color:#ad1456;
+}
+.nag{
+    background-color:#78002e;
+    padding:2%;
+    text-align:center;
+    color:white;
+}
+.d{
+    color:olivedrab;
+    text-align: center;
+}

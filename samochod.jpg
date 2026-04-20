@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang ="pl">
+    <head>
+    <title>Całodobowa stacja paliw</title>
+    <meta charset = "utf-8">
+    <link rel ="stylesheet" href="styl2.css">
+    </head>
+    <body>
+    <div class="nag">
+        <h1>Całodobowa stacja paliw</h1>
+    </div>
+    <div class="d">
+        <img src="home.png">
+        <img src="znak.png">
+        <a href ="">Pobierz dokumenty</a>
+    </div>
+    </table>
+        <?php
+
+        ?>
+    </body>
+</html>
